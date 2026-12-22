@@ -2,10 +2,7 @@
   <h1>¡Hola! Soy María Paula Pinillo 👋</h1>
   <h3>Data Engineering | ETL Pipelines | Analytics & Python</h3>
   
-  <p>
-    Apasionada por transformar datos crudos en decisiones estratégicas mediante arquitecturas escalables, procesamiento batch y streaming en tiempo real.
-  </p>
-
+ 
   <!-- Badges de Contacto -->
   <p>
     <a href="https://www.linkedin.com/in/[TU-USUARIO-LINKEDIN]" target="_blank">
